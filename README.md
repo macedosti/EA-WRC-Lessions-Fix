@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/37044399/README.1.md)
-# EA-WRC-Lessions-Fix# EA SPORTS WRC — Snow Rally School Reset Fix
+# EA SPORTS WRC — Snow Rally School Reset Fix
 
 Fixes the known bug where the snow Rally School lessons (**#2, #3, #4 and #11**)
 give you a "Reset Penalty" a couple of seconds after the start, while driving
